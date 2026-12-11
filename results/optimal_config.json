@@ -1,0 +1,37 @@
+{
+  "optimal_config": {
+    "chunk_size": 256,
+    "chunk_overlap": 0,
+    "embedding_model": "minilm",
+    "retrieval_method": "hybrid",
+    "hybrid_alpha": 0.65,
+    "top_k": 3,
+    "use_reranker": true,
+    "rerank_candidates": 20,
+    "prompt_strategy": "strict_grounded",
+    "active_only": true,
+    "abstention_threshold": 0.22
+  },
+  "held_out_summary": {
+    "experiment_id": "Validation: Held-Out Test Set",
+    "config_label": "Optimal Configuration (Held-Out)",
+    "precision_at_k": 0.3519,
+    "recall_at_k": 0.9722,
+    "mrr": 1.0,
+    "hit_rate": 1.0,
+    "answer_correctness": 0.7164,
+    "faithfulness": 0.8642,
+    "context_relevance": 0.6296,
+    "answer_relevance": 0.8574,
+    "citation_accuracy": 0.7576,
+    "hallucination_rate": 0.1358,
+    "abstention_accuracy": 1.0,
+    "rbac_privacy_rate": 1.0,
+    "avg_retrieval_ms": 322.4964,
+    "avg_generation_ms": 0.2282,
+    "avg_total_ms": 324.027,
+    "avg_input_tokens": 245.4091,
+    "avg_output_tokens": 55.8182,
+    "num_queries": 22
+  }
+}

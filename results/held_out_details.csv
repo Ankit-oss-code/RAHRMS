@@ -1,0 +1,23 @@
+qid,category,question,expected_docs,retrieved_docs,abstained,answer_correctness,faithfulness,citation_accuracy,total_ms
+Q025,simple,What are the core collaboration hours?,AT,"AT,WF,TR",False,0.8,1.0,0.5,273.18
+Q026,simple,When is business class permitted for flights?,TR,"TR,BE",False,0.843,1.0,1.0,307.19
+Q027,simple,What three rating tiers are used in performance appraisals?,PA,"PA,PR",False,0.773,0.917,1.0,333.21
+Q028,simple,Who approves final promotion decisions?,PR,"PR,TR",False,0.793,1.0,1.0,322.68
+Q029,simple,What happens to unreported missed punches after 2 working days?,AT,"AT,CO,WF",False,0.881,1.0,1.0,333.47
+Q030,simple,Are family members allowed to use company laptops?,IT,"IT,WF",False,0.812,1.0,1.0,329.0
+Q045,multi_section,What are the maternity and paternity leave entitlements and how do they interact with benefits?,"LV,BE","LV,BE",True,0.0,0.176,0.0,343.68
+Q046,multi_section,What happens if an expense claim is submitted after 30 days without itemised receipts?,EX,"EX,BE",False,0.833,1.0,1.0,349.23
+Q047,multi_section,Can an on-site shift employee work from home if approved by a manager?,WF,"WF,TR",False,0.8,1.0,1.0,298.13
+Q048,multi_section,How many days in advance should flights be booked and with whose approval?,TR,"TR,BE",False,0.812,1.0,1.0,342.42
+Q049,multi_section,What must an employee do if a company badge or laptop is stolen?,IT,"IT,CO",False,0.812,1.0,0.5,353.66
+Q050,multi_section,Who is excluded from promotion eligibility despite having 12 months in grade?,"PR,PA","PR,WF",False,0.407,0.87,1.0,321.71
+Q070,personalised,Can I carry forward my remaining leave balance?,LV,LV,False,0.835,0.696,0.0,316.1
+Q071,personalised,How much unused leave can I roll over?,LV,"LV,WF",False,0.024,0.857,1.0,324.6
+Q072,personalised,What is my resignation notice period?,NP,"NP,LV",False,0.778,0.891,0.667,328.69
+Q073,personalised,How much of my training budget is left?,LD,"LD,LV",False,0.8,0.571,0.0,327.99
+Q074,personalised,Am I eligible for promotion this cycle?,PR,"PR,PA",False,0.756,0.917,1.0,323.06
+Q075,personalised,What is my 2026 appraisal status?,PA,"PA,PR",True,0.0,0.118,0.0,314.88
+Q087,unanswerable,What is the childcare creche subsidy per month?,,"LD,LV",True,1.0,1.0,1.0,309.25
+Q088,unanswerable,How are referral bonuses paid out?,,"LV,LD",True,1.0,1.0,1.0,302.48
+Q089,unanswerable,What is the overtime pay multiplier on public holidays?,,"LV,WF",True,1.0,1.0,1.0,338.78
+Q090,unanswerable,Does the company provide interest-free housing loans?,,"CO,PR",True,1.0,1.0,1.0,335.18
